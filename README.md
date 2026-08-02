@@ -39,9 +39,11 @@ whoami
 
 ## 🚀 Featured Projects
 
-- 🎮 
+- 🖌️ Ai virtual painting
+- 🎮 tic tak toe, rock paper sizer
 - 🤖 Discord Bot Dashboard
 - 🌐 Portfolio
+- 🏨 Hotel management system 
 - 🔐 Cyber Labs
 
 ## 🌐 Connect
