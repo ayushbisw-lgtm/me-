@@ -17,7 +17,7 @@ whoami
 ## 🛠 Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,java,cpp,mongodb,mysql,firebase,docker,linux,git,github,figma&perline=9"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,java,cpp,mongodb,mysql,firebase,linux,git,github,=7"/>
 </p>
 
 ## 📊 GitHub Stats
