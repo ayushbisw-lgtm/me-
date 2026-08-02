@@ -39,7 +39,7 @@ whoami
 
 ## 🚀 Featured Projects
 
-- 🎮 VibeForge 1.0
+- 🎮 
 - 🤖 Discord Bot Dashboard
 - 🌐 Portfolio
 - 🔐 Cyber Labs
