@@ -13,7 +13,6 @@ whoami
 - 🔐 Cybersecurity Enthusiast
 - 💻 Full Stack Developer
 - 🎨 UI/UX Designer
-- 🎮 Builder of **VibeForge 1.0**
 
 ## 🛠 Tech Stack
 
@@ -52,4 +51,4 @@ whoami
 - Instagram: https://www.instagram.com/_mr_a_y_u_s_h_/
 
 ---
-**CODE • CRAFT • CREATE**
+#HALFBLOODPRINCE!!
