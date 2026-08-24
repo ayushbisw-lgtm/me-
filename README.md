@@ -51,6 +51,7 @@ whoami
 - LinkedIn: https://www.linkedin.com/in/ayush-biswas-533b28373/
 - GitHub: https://github.com/ayushbisw-lgtm
 - Instagram: https://www.instagram.com/_mr_a_y_u_s_h_/
+- Mail id : ayushbisw@gmail.com
 - 
 
 ---
