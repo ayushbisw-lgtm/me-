@@ -1,29 +1,25 @@
-<!-- CYBERSECURITY PROFILE -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:000000,100:252525&text=AYUSH%20BISWAS&fontColor=FFFFFF&fontSize=48&fontAlignY=45&desc=CYBERSECURITY%20%7C%20FULL%20STACK%20DEVELOPER&descAlignY=65&descSize=13" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:292929&height=200&section=header&text=AYUSH%20BISWAS&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=CYBERSECURITY%20%2F%2F%20FULL%20STACK%20DEVELOPER&descSize=14&descAlignY=58" width="100%"/>
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=550&lines=Exploring+Cybersecurity;Building+Secure+Applications;Learning+%7C+Building+%7C+Securing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2500&pause=800&color=FFFFFF&center=true&vCenter=true&width=600&lines=Initializing+Developer+Profile...;Exploring+Cybersecurity;Building+Secure+Applications;Think.+Code.+Build.+Secure." />
 
 </div>
 
+```text
+ayush@github:~$ whoami
+```
+
+I'm a Computer Science student at **ADAMAS University**, interested in cybersecurity, ethical hacking, and full-stack development.
+
+- 🔐 Exploring application security and ethical hacking
+- 💻 Building full-stack applications
+- 🐧 Linux and open-source enthusiast
+- 🚀 Learning by building real-world projects
+
 ---
 
-### `whoami`
-
-I'm a Computer Science and Engineering student at **ADAMAS University**, passionate about cybersecurity, full-stack development, and building secure digital solutions.
-
-- 🔐 Exploring Cybersecurity & Ethical Hacking
-- 💻 Developing Full-Stack Applications
-- 🐧 Linux Enthusiast
-- 🚀 Learning through real-world projects
-
----
-
-### `tech_stack`
+### `01 // TECHNOLOGIES`
 
 <div align="center">
 
@@ -31,73 +27,58 @@ I'm a Computer Science and Engineering student at **ADAMAS University**, passion
 
 </div>
 
----
+### `02 // FEATURED PROJECTS`
 
-### `featured_projects`
+| Project | Description |
+|:---|:---|
+| **Smart Attendance System** | Smart attendance management |
+| **Password & Push** | Authentication and push notifications |
+| **AURA AI** | Personal AI assistant and automation |
 
-**01 / Smart Attendance System**
-
-Attendance management application designed to simplify attendance tracking.
-
-**02 / Password & Push**
-
-Authentication and push notification web application.
-
-**03 / AURA AI**
-
-Personal AI assistant concept focused on productivity and automation.
-
----
-
-### `github_statistics`
+### `03 // LIVE GITHUB ANALYTICS`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ayushbisw-lgtm&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF&include_all_commits=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ayushbisw-lgtm&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=aaaaaa&icon_color=ffffff&include_all_commits=true"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushbisw-lgtm&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=AAAAAA" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushbisw-lgtm&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=aaaaaa"/>
 
-<br/><br/>
+<br/>
 
-<img src="https://streak-stats.demolab.com?user=ayushbisw-lgtm&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF" width="75%" />
+<img src="https://streak-stats.demolab.com?user=ayushbisw-lgtm&theme=dark&hide_border=true&background=0d1117&ring=ffffff&fire=ffffff&currStreakLabel=ffffff" width="85%"/>
 
 </div>
 
----
-
-### `contribution_activity`
+### `04 // CONTRIBUTION ACTIVITY`
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushbisw-lgtm&bg_color=000000&color=FFFFFF&line=888888&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushbisw-lgtm&bg_color=0d1117&color=ffffff&line=888888&point=ffffff&area=true&hide_border=true" width="100%"/>
 
 </div>
 
----
-
-### `connect_with_me`
+### `05 // CONTRIBUTION SNAKE`
 
 <div align="center">
 
-<a href="https://github.com/ayushbisw-lgtm">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/ayush-biswas-533b28373/">
-<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://ayush-biswas1.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-<a href="https://www.instagram.com/_mr_a_y_u_s_h_/">
-<img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
+<img src="https://raw.githubusercontent.com/ayushbisw-lgtm/ayushbisw-lgtm/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution snake"/>
+
+</div>
+
+### `06 // CONNECT`
+
+<div align="center">
+
+<a href="https://github.com/ayushbisw-lgtm"><img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=000000"/></a>
+<a href="https://www.linkedin.com/in/ayush-biswas-533b28373/"><img src="https://img.shields.io/badge/LINKEDIN-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000"/></a>
+<a href="https://ayush-biswas1.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=000000"/></a>
 
 <br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=FFFFFF" width="80%" />
 
 **THINK. CODE. BUILD. SECURE.**
 
-<sub>Building skills. Creating solutions. Securing the future.</sub>
+<sub>Learning today. Securing tomorrow.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:292929,100:000000&height=100&section=footer" width="100%"/>
 
 </div>
