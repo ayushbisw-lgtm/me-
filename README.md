@@ -1,116 +1,103 @@
-# Hi, I'm Ayush Biswas 👋
+<!-- CYBERSECURITY PROFILE -->
 
-### Cybersecurity Enthusiast | Full-Stack Developer | CSE Student
+<div align="center">
 
-I’m a Computer Science and Engineering student at **ADAMAS University**, passionate about building secure, scalable, and meaningful digital solutions.
+<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:000000,100:252525&text=AYUSH%20BISWAS&fontColor=FFFFFF&fontSize=48&fontAlignY=45&desc=CYBERSECURITY%20%7C%20FULL%20STACK%20DEVELOPER&descAlignY=65&descSize=13" width="100%" />
 
-I enjoy exploring cybersecurity, developing full-stack applications, experimenting with Linux, and turning ideas into practical projects.
+<br/>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=550&lines=Exploring+Cybersecurity;Building+Secure+Applications;Learning+%7C+Building+%7C+Securing" />
 
-## ABOUT ME
-
-- 🎓 B.Tech in Computer Science & Engineering — ADAMAS University
-- 🔐 Interested in Cybersecurity, Ethical Hacking & Application Security
-- 💻 Building Full-Stack Web Applications
-- 🐧 Linux enthusiast and open-source explorer
-- 🚀 Focused on learning by building real-world projects
-- 🌱 Always exploring new technologies and improving my skills
+</div>
 
 ---
 
-## TECH STACK & TOOLS
+### `whoami`
 
-**Languages**
+I'm a Computer Science and Engineering student at **ADAMAS University**, passionate about cybersecurity, full-stack development, and building secure digital solutions.
 
-![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-000000?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-000000?style=flat-square&logo=mysql&logoColor=white)
-
-**Frontend Development**
-
-![HTML5](https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000000?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Backend & Database**
-
-![Node.js](https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-000000?style=flat-square&logo=firebase&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-000000?style=flat-square&logo=supabase&logoColor=white)
-
-**Tools & Platforms**
-
-![Linux](https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-000000?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+- 🔐 Exploring Cybersecurity & Ethical Hacking
+- 💻 Developing Full-Stack Applications
+- 🐧 Linux Enthusiast
+- 🚀 Learning through real-world projects
 
 ---
 
-## FEATURED PROJECTS
+### `tech_stack`
 
-### 🔐 Smart Attendance System
-A smart attendance management project focused on simplifying attendance tracking and management.
+<div align="center">
 
-### 🔑 Password & Push
-A web application exploring modern authentication and push notification functionality.
+<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,react,nextjs,nodejs,express,firebase,supabase,linux,git,github&theme=dark" />
 
-### 🤖 AURA AI
-A personal AI assistant concept designed around productivity, task management, and automation.
-
-### 🛡️ Cybersecurity Projects
-Exploring authentication, application security, security concepts, and practical cybersecurity implementations.
+</div>
 
 ---
 
-## GITHUB STATISTICS
+### `featured_projects`
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ayushbisw-lgtm&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC&icon_color=FFFFFF&include_all_commits=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushbisw-lgtm&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC" height="165" />
-</p>
+**01 / Smart Attendance System**
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ayushbisw-lgtm&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF" width="70%" />
-</p>
+Attendance management application designed to simplify attendance tracking.
 
----
+**02 / Password & Push**
 
-## CONTRIBUTION GRAPH
+Authentication and push notification web application.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushbisw-lgtm&bg_color=000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true" width="100%" />
-</p>
+**03 / AURA AI**
+
+Personal AI assistant concept focused on productivity and automation.
 
 ---
 
-## CONNECT WITH ME
+### `github_statistics`
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ayush-biswas-533b28373/">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/ayushbisw-lgtm">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://ayush-biswas1.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/_mr_a_y_u_s_h_/">
-    <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-</p>
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ayushbisw-lgtm&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF&include_all_commits=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushbisw-lgtm&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=AAAAAA" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=ayushbisw-lgtm&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF" width="75%" />
+
+</div>
 
 ---
 
-<p align="center">
-  <b>BUILD. SECURE. INNOVATE.</b>
-  <br/>
-  <sub>Learning today. Building for tomorrow.</sub>
-</p>
+### `contribution_activity`
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushbisw-lgtm&bg_color=000000&color=FFFFFF&line=888888&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+### `connect_with_me`
+
+<div align="center">
+
+<a href="https://github.com/ayushbisw-lgtm">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/ayush-biswas-533b28373/">
+<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://ayush-biswas1.netlify.app/">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://www.instagram.com/_mr_a_y_u_s_h_/">
+<img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=FFFFFF" width="80%" />
+
+**THINK. CODE. BUILD. SECURE.**
+
+<sub>Building skills. Creating solutions. Securing the future.</sub>
+
+</div>
